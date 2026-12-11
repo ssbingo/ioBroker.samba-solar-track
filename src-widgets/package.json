@@ -6,7 +6,7 @@
     "dependencies": {
         "@emotion/react": "^11.14.0",
         "@emotion/styled": "^11.14.1",
-        "@iobroker/types-vis-2": "^2.20.1",
+        "@iobroker/types-vis-2": "^2.20.15",
         "@module-federation/vite": "^1.23.0",
         "@mui/material": "^9.4.0",
         "@mui/system": "^9.5.0",
